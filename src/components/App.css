@@ -1,0 +1,40 @@
+#header{
+    background-color: lightskyblue;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 0;
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+    top: 0px;
+}
+#veg-display{
+    display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: green;
+  border-radius: 50%;
+}
+#non-veg-display{
+    display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color:red;
+  border-radius: 50%;
+}
+.food-card{
+    height: 150px;
+}
+.location-list-group:hover{
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+
+}
+a{
+  text-decoration: none;
+  color: black;
+}
+.dishes-img{
+  height: 100px;
+}
